@@ -17,6 +17,9 @@ def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(text)
+    # No trailing newline: the gate counts every character, so the file
+    # holds exactly the line above, nothing more.
+    print(f"wrote /output/entry.txt ({len(text)} chars)")
 
 
 if __name__ == "__main__":

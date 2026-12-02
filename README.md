@@ -11,6 +11,15 @@ Entry for the [make.fun bounty "Sell Sunscreen to a Vampire"](https://make.fun/b
 
 137 characters — inside the 1–199 character gate. `main.py` writes it to `/output/entry.txt`.
 
+## Gate check (local run)
+
+```
+$ python3 main.py
+wrote /output/entry.txt (137 chars)
+```
+
+Output is exactly the line above: UTF-8, 137 chars, no trailing newline.
+
 ## Why this line
 
 The judge (GLM pairwise, blind rounds) weighs, in order: on-subject, funny,
